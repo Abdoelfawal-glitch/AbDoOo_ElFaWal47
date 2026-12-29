@@ -4,6 +4,7 @@ CACHE MANIFEST
 CACHE:
 index.html
 sw.js
+myphoto.jpg
 
 NETWORK:
 *
